@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafe Novâ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <h1>Cafe Novâ</h1>
+  <button class="theme-btn" onclick="toggleTheme()">🌙 Dark</button>
+</header>
+
+<!-- NAV -->
+<nav>
+  <a href="#">Home</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+  <a href="#bestsellers">Bestsellers</a>
+  <a href="#features">Why Visit Us</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#offers">Offers</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#location">Location</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <img src="https://images.pexels.com/photos/8425208/pexels-photo-8425208.jpeg" class="active" alt="Cafe 1">
+  <img src="https://images.pexels.com/photos/8245196/pexels-photo-8245196.jpeg" alt="Cafe 2">
+  <img src="https://images.pexels.com/photos/302468/pexels-photo-302468.jpeg" alt="Cafe 3">
+  <div class="hero-text">
+    <p>Start with us, stay for the experience</p>
+    <div class="hero-btns">
+      <button class="menu-btn" onclick="openMenu()">📋 View Menu</button>
+    </div>
+  </div>
+  <div class="slide-dots" id="dots"></div>
+</section>
+
+<!-- STATS -->
+<div class="stats-section">
+  <div class="stat-card"><div class="stat-number" data-target="12500" data-suffix="+">0</div><div class="stat-label">Happy Customers</div></div>
+  <div class="stat-card"><div class="stat-number" data-target="85" data-suffix="+">0</div><div class="stat-label">Menu Items</div></div>
+  <div class="stat-card"><div class="stat-number" data-target="7" data-suffix="">0</div><div class="stat-label">Years of Service</div></div>
+  <div class="stat-card"><div class="stat-number" data-target="2300" data-suffix="+">0</div><div class="stat-label">5-Star Reviews</div></div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="animate">
+  <h2>About Us</h2>
+  <p>Cafe Novâ offers premium coffee, cozy ambience and delicious food.
+  Every visit brings comfort and memorable moments.
+  We focus on quality, taste and experience for every customer.
+  Founded in 2018, we have been serving Bhubaneswar with love and passion for great food and coffee.</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="animate">
+  <h2>Quick Contact</h2>
+  <div class="contact">
+    <a href="tel:+911234567890">📞 Call Us</a>
+    <a href="#location">📍 View Map</a>
+    <a href="https://wa.me/911234567890">💬 WhatsApp</a>
+    <a href="mailto:hello@cafenova.in">✉️ Email</a>
+  </div>
+  <div class="hours-box animate">
+    <h3>Opening Hours</h3>
+    <div class="hours-grid">
+      <span>Mon – Fri</span><span>8:00 AM – 10:00 PM</span>
+      <span>Sat – Sun</span><span>9:00 AM – 11:00 PM</span>
+    </div>
+  </div>
+</section>
+
+<!-- BESTSELLERS -->
+<section id="bestsellers" class="animate">
+  <h2>Our Bestsellers</h2>
+  <div class="bestsellers">
+    <div class="item">
+      <img src="https://images.pexels.com/photos/315755/pexels-photo-315755.jpeg" alt="Coffee">
+      <p>Signature Coffee</p><span class="price">₹149</span>
+    </div>
+    <div class="item">
+      <img src="https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg" alt="Pizza">
+      <p>Woodfire Pizza</p><span class="price">₹349</span>
+    </div>
+    <div class="item">
+      <img src="https://images.pexels.com/photos/5792322/pexels-photo-5792322.jpeg" alt="Chicken">
+      <p>Chicken Delight</p><span class="price">₹299</span>
+    </div>
+    <div class="item">
+      <img src="https://images.pexels.com/photos/5379707/pexels-photo-5379707.jpeg" alt="Dessert">
+      <p>Chocolate Dessert</p><span class="price">₹199</span>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="animate">
+  <h2>Why Visit Us</h2>
+  <div class="features">
+    <div class="feature"><div class="icon">☕</div>Premium Coffee</div>
+    <div class="feature"><div class="icon">🍰</div>Fresh Desserts</div>
+    <div class="feature"><div class="icon">📶</div>Free WiFi</div>
+    <div class="feature"><div class="icon">🪑</div>Cozy Ambience</div>
+    <div class="feature"><div class="icon">⚡</div>Fast Service</div>
+    <div class="feature"><div class="icon">💰</div>Affordable Prices</div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="animate">
+  <h2>Gallery</h2>
+  <p style="font-size:12px;color:gray;margin-bottom:10px">Swipe → to view more</p>
+  <div class="scroll-wrapper">
+    <div class="scroll-track">
+      <img src="https://images.pexels.com/photos/1854652/pexels-photo-1854652.jpeg" alt="Gallery 1">
+      <img src="https://images.pexels.com/photos/827513/pexels-photo-827513.jpeg" alt="Gallery 2">
+      <img src="https://images.pexels.com/photos/910086/pexels-photo-910086.jpeg" alt="Gallery 3">
+      <img src="https://images.pexels.com/photos/7688357/pexels-photo-7688357.jpeg" alt="Gallery 4">
+    </div>
+  </div>
+</section>
+
+<!-- OFFERS -->
+<section id="offers" class="animate">
+  <h2>Special Offers</h2>
+  <div class="offers">
+    <div class="offer-card">🔥 <strong>Buy 1 Get 1 Free</strong> — Coffee all day</div>
+    <div class="offer-card">🎓 <strong>Student Discount</strong> — 15% off with ID</div>
+    <div class="offer-card">⏰ <strong>Happy Hour</strong> — 3 PM to 5 PM daily</div>
+    <div class="offer-card">💝 <strong>Weekend Combo</strong> — Special family deals</div>
+    <div class="offer-card">☕ <strong>Free Cookie</strong> — With every coffee order</div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="animate">
+  <h2>Customer Reviews</h2>
+  <div class="reviews">
+    <div class="review"><div class="stars">★★★★★</div><p>"Amazing ambience!"</p><span class="reviewer">— Priya S.</span></div>
+    <div class="review"><div class="stars">★★★★★</div><p>"Loved the food!"</p><span class="reviewer">— Rahul M.</span></div>
+    <div class="review"><div class="stars">★★★★☆</div><p>"Very cozy and relaxing."</p><span class="reviewer">— Ananya K.</span></div>
+    <div class="review"><div class="stars">★★★★★</div><p>"Best cafe experience!"</p><span class="reviewer">— Sanjay P.</span></div>
+    <div class="review"><div class="stars">★★★★★</div><p>"Highly recommended!"</p><span class="reviewer">— Deepika R.</span></div>
+    <div class="review"><div class="stars">★★★★☆</div><p>"Nice place to chill."</p><span class="reviewer">— Arjun T.</span></div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section id="location" class="animate">
+  <h2>Find Us</h2>
+  <iframe class="map-frame" src="https://www.google.com/maps?q=Bhubaneswar&output=embed" title="Location" allowfullscreen></iframe>
+  <div class="address">
+    Cafe Novâ<br>
+    221 Market Street, Unit 3<br>
+    Near Master Canteen Square<br>
+    Bhubaneswar, Odisha 751001, India
+  </div>
+</section>
+
+<!-- MENU POPUP -->
+<div class="menu-overlay" id="menuOverlay" onclick="closeMenu()">
+  <button class="menu-close" onclick="closeMenu()">✕ Close</button>
+  <div class="menu-content" onclick="event.stopPropagation()">
+    <h2>Our Menu</h2>
+    <img src="https://images.pexels.com/photos/262897/pexels-photo-262897.jpeg" class="menu-img" alt="Menu 1">
+    <img src="https://images.pexels.com/photos/7613568/pexels-photo-7613568.jpeg" class="menu-img" alt="Menu 2">
+  </div>
+</div>
+
+<!-- AI CHATBOT -->
+<button class="chat-fab" id="chatFab" onclick="openChat()">
+  🤖<span class="chat-fab-badge">AI</span>
+</button>
+
+<div class="chatbot-window" id="chatWindow">
+  <div class="chatbot-header">
+    <div class="chatbot-header-info">
+      <div class="chatbot-avatar">🤖</div>
+      <div>
+        <div class="chatbot-title">Nova AI Assistant</div>
+        <div class="chatbot-subtitle"><span class="online-dot"></span> Online — Cafe Novâ</div>
+      </div>
+    </div>
+    <button class="chatbot-close" onclick="closeChat()">✕</button>
+  </div>
+  <div class="chatbot-messages" id="chatMessages"></div>
+  <div class="quick-replies" id="quickReplies">
+    <button class="qr-btn" onclick="sendQuick(this)">What are your specialties?</button>
+    <button class="qr-btn" onclick="sendQuick(this)">Opening hours?</button>
+    <button class="qr-btn" onclick="sendQuick(this)">Do you have WiFi?</button>
+    <button class="qr-btn" onclick="sendQuick(this)">Current offers?</button>
+    <button class="qr-btn" onclick="sendQuick(this)">Where are you located?</button>
+  </div>
+  <div class="chatbot-input-row">
+    <input class="chatbot-input" id="chatInput" placeholder="Ask anything about Cafe Novâ..."
+      onkeydown="if(event.key==='Enter') sendMessage()">
+    <button class="chatbot-send" id="chatSend" onclick="sendMessage()">➤</button>
+  </div>
+</div>
+
+<!-- FLOATING BUTTONS -->
+<div class="whatsapp-tip">Chat with us</div>
+<a href="https://wa.me/911234567890" class="whatsapp">💬</a>
+<button class="top-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-content">
+    <div><strong>Cafe Novâ</strong>221 Market Street, Bhubaneswar<br>+91 1234567890</div>
+    <div><strong>Hours</strong>Mon–Fri: 8am–10pm<br>Sat–Sun: 9am–11pm</div>
+    <div><strong>Follow Us</strong>
+      <a href="#" style="color:white">Instagram</a> ·
+      <a href="#" style="color:white">Facebook</a>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Cafe Novâ — All rights reserved</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
